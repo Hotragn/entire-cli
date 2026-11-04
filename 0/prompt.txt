@@ -1,0 +1,25 @@
+* Now understand the repo in detail.
+* Read contributing md, claude md if available, or agent md
+* Check rules we need to follow for repo
+* Check all PRs, what needs help, and analyze
+* Participate in discussions and reply naturally to help them and reply only whats asked or based on question
+* Do contributions that would add value and make the entire more better for userS
+* You could also start off with Find open issues in entireio/cli labeled good first issue or help wanted that don’t already have an assignee or a linked PR. 
+
+
+RULES TO FOLLOW: 
+
+Review before contributing to make sure its right, not redundant and not taken by anyone else. 
+Make all wording in natural, simple tone. Dont include ai buzz words, vague replies, responses, codes. No ai trailers or co-author.
+
+---
+
+yes, post both comments
+
+---
+
+Detect this project's dev servers, write them to .claude/launch.json, then call preview_start.
+
+---
+
+check replies and work
